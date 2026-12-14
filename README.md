@@ -202,7 +202,7 @@ Generic tools:
 * Small Bottle, Big Pipe: Quantifying and Addressing the Impact of Data Centers on Public Water Systems - [Han et al. (2026)](https://arxiv.org/abs/2603.02705)
 * Green Prompting: Characterizing Prompt-driven Energy Costs of LLM Inference - [Adamska et al. (2026)](https://arxiv.org/abs/2503.10666)
 * The Energy Footprint of LLM-Based Environmental Analysis: LLMs and Domain Products - [Bao et al. (2026)](https://arxiv.org/abs/2604.00053)
-* Accounting for Purchased Artificial Intelligence Inference in Corporate Greenhouse Gas Inventories: A Token-Based Method - [Llopis-Garcia (2026)](https://arxiv.org/abs/2606.10660)
+* Accounting for Purchased Artificial Intelligence Inference in Corporate Greenhouse Gas Inventories: A Token-Based Method - [Llopis-Garcia (2026)](https://doi.org/10.1016/j.spc.2026.11.003)
 
 
 ### Survey Papers
